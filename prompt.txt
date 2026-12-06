@@ -1,0 +1,12 @@
+Build an entry for the make.fun bounty "One Line Only: Your Cat's Honest Review of You" (slug u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af).
+
+The entry program (main.ts, Node 22, standard library only) must write exactly one line of text to /output/entry.txt: the honest review a cat would give its human. The line is:
+
+Dinner is late, the door is shut, and your face is my 3 a.m. racetrack. Five stars, would tolerate you again.
+
+Rules for the program:
+- Deterministic: no network, no clock, no randomness.
+- Read the output directory in this order: MAKEFUN_OUTPUT_DIR first (the grader mount), then OUTPUT_DIR, then /output.
+- Validate the gate before writing: the text must be UTF-8, 1-120 characters, a single line, and not only whitespace.
+- Write exactly that one line followed by a trailing newline to entry.txt in the chosen output directory, and nothing else.
+- Keep the code small, clear, and self-contained.
